@@ -13,7 +13,7 @@ public class AutoBattleSimulation : MonoBehaviour
         int sumEnemyHealth = 0; // 남은 적 체력을 합산할 변수
         bool hasAttacked = false; // 공격했는 지 bool을 통해 확인
 
-        if (enemyHealths.Length > 0 && enemyHealths != null) // 배열이 비어있는지 확인하고 배열이 비어있지 않다면 반복문 실행
+        if (enemyHealths != null && enemyHealths.Length > 0) // 배열이 null이 아닌지 & 길이가 0보다 큰지 확인
         {
             for (int i = 0; i < enemyHealths.Length; i++) // 적의 숫자 만큼 반복
             {
@@ -52,7 +52,7 @@ public class AutoBattleSimulation : MonoBehaviour
         }
         else // 배열에 비어있다면(적이 없다면) 아래 내용을 출력
         {
-            Debug.Log("빈 배열 : 적이 없습니다.");
+            Debug.Log("적이 없습니다.");
         }
     }
 }
