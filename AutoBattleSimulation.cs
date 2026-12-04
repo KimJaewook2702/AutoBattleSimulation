@@ -50,7 +50,7 @@ public class AutoBattleSimulation : MonoBehaviour
             Debug.Log($"남은 체력의 합계 : {sumEnemyHealth}");
             Debug.Log($"실제 공격 횟수 : {playerAttackCount}");
         }
-        else // 배열에 비어있다면(적이 없다면) 아래 내용을 출력
+        else // 배열이 비어있다면(적이 없다면) 아래 내용을 출력
         {
             Debug.Log("적이 없습니다.");
         }
