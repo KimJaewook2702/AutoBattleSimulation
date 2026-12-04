@@ -5,7 +5,7 @@ public class AutoBattleSimulation : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        int[] enemyHealths = { 5,4,3,2}; // 적 
+        int[] enemyHealths = {10}; // 적 
         int playerDamage = 2; // 플레이어 공격력
         int playerAttackCount = 0; // 플레이어 공격 횟수를 카운트할 변수
         int aliveEnemyCount = 0; // 생존한 적을 카운트
